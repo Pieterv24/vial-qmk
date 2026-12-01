@@ -13,3 +13,8 @@ SLEEP_LED_ENABLE = no       # Breathing sleep LED during USB suspend
 NKRO_ENABLE = no            # USB Nkey Rollover
 
 ENCODER_ENABLE = yes		# Enable encoders
+
+# Workarounds for avr-libc >= 2.3 / avr-gcc >= 16:
+# - pgmspace.h no longer pulls in avr/io.h (send_string.c needs TCNTx)
+# - lufa.c trips -Wunused-but-set-variable
+EXTRAFLAGS += -include avr/io.h -Wno-error=unused-but-set-variable

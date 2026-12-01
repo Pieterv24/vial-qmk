@@ -3,7 +3,7 @@
     "vendorId": "0x23F2",
     "productId": "0x78A1",
     "lighting": "none",
-    "matrix": { "rows": 8, "cols": 12 },
+    "matrix": { "rows": 8, "cols": 6 },
     "layouts": {
         "keymap": [
             [{"y":0.25,"x":3},"0,3",{"x":8},"4,2"],

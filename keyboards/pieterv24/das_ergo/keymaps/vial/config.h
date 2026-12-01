@@ -4,8 +4,8 @@
 
 #define VIAL_KEYBOARD_UID {0x86, 0xC8, 0x1F, 0x60, 0x60, 0xEF, 0x15, 0x09}
 
-#define VIAL_UNLOCK_COMBO_ROWS { 0, 0 }
-#define VIAL_UNLOCK_COMBO_COLS { 0, 11 }
+#define VIAL_UNLOCK_COMBO_ROWS { 0, 4 }
+#define VIAL_UNLOCK_COMBO_COLS { 0, 5 }
 
 #define VIAL_ENCODER_DEFAULT { \
     KC_VOLD, KC_VOLU,       KC_LEFT, KC_RIGHT, \
